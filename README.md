@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Chess Coach
 
 A chess board with a Stockfish 19 coach, a comparison with Carlsen's recorded games, and rated puzzles. It installs as an app on phones and computers and works offline once loaded.
@@ -45,3 +46,7 @@ After changing any file, open `sw.js` and change `VERSION` (for example `chess-c
 - **Stockfish** is free software under the GNU General Public License v3 (see `STOCKFISH-COPYING.txt`). The browser build is stockfish.js 19.0.1 by Nathan Rugg / Chess.com. Source code: https://github.com/official-stockfish/Stockfish (tag `sf_19`) and https://github.com/nmrugg/stockfish.js (v19.0.1). If you distribute the app, keep this notice and these source links available to your users.
 - **Puzzles** come from the Lichess puzzle database (https://database.lichess.org), released under CC0.
 - **Carlsen's games** were compiled from public game collections. They show what he played, not advice from him; the app is not affiliated with or endorsed by Magnus Carlsen.
+=======
+# chess-
+a chess app for all 
+>>>>>>> 9d283ec7c4957efd13b92c5da926c022e9bfb25c
